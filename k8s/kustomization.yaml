@@ -24,7 +24,7 @@ patches:
       # 1. Update the routing rule to match your raw IP address
       - op: replace
         path: /spec/rules/0/host
-        value: "petclinic.local" # <-- Replace this with your FQDN
+        value: "petclinic.ryan.nkp-wlc-a.nutanix.buildit.services" # <-- Replace this with your FQDN
     # Update the image repository to match your new location
   - target:
       kind: ImageRepository
