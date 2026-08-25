@@ -3,13 +3,15 @@ kind: Ingress
 metadata:
   name: spring-cloud-petclinic-service
   annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+    external-dns.alpha.kubernetes.io/register: true 
 spec:
   ingressClassName: kommander-traefik
   # tls:
   #   - hosts:
   #       - petclinic.local
   rules:
-    - host: petclinic.local
+    - host: petclinic.ryan.nkp-wlc-a.nutanix.buildit.services
       http:
         paths:
           - path: /
